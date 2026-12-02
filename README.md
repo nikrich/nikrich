@@ -13,9 +13,7 @@
 <br/>
 
 <!-- South Africa GitHub ranking - the headline -->
-<a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/south_africa.md">
-  <img src="https://img.shields.io/badge/SOUTH%20AFRICA%20%2311-TOP%20GITHUB%20CONTRIBUTOR%20%C2%B7%202026-ffd700?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=ffd700" alt="South Africa #11 GitHub contributor 2026" />
-</a>
+[![gayanvoice/top-github-users/south_africa](https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/south_africa/nikrich.svg)](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/south_africa.md#nikrich)
 
 <br/><br/>
 
